@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+</head>
+
+<body>
+
+    <h2>Javascript Time based Greeting </h2>
+
+    <p>Click the button to get the time based greeting</p>
+
+    <button onclick="myfunction()"> Try me</button>
+
+    <p id="hour"></p>
+    <p id="greet"></p>
+
+    <script>
+
+        function myfunction() {
+
+            var greeting;
+            var time = new Date().getHours();
+
+            if (time < 11) {
+
+                greeting = "Good Morning";
+
+            } else if (time < 16) {
+
+                greeting = "Good Afternoon";
+
+            } else if (time < 20) {
+
+                greeting = "Good Evening";
+
+            }
+
+            document.getElementById("hour").innerHTML = "current hour is " + time;
+            document.getElementById("greet").innerHTML = greeting;
+        }
+
+    </script>
+
+</body>
+
+</html>
